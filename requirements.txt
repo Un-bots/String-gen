@@ -3,8 +3,8 @@ motor==3.1.1
 pymongo==4.3.3
 psutil==5.9.4
 pyromod==1.5
-pyrogram==2.0.88
+kurigram
 pyrogram1==0.1.0
 python-dotenv==0.21.0
 TgCrypto==1.2.5
-telethon==1.26.1
+telethon
