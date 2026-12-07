@@ -1,7 +1,6 @@
 from pyrogram.types import Message
 from telethon import TelegramClient
 from pyrogram import Client, filters
-from pyrogram1 import Client as Client1
 from asyncio.exceptions import TimeoutError
 from telethon.sessions import StringSession
 from pyrogram.types import InlineKeyboardMarkup, InlineKeyboardButton
@@ -13,14 +12,18 @@ from pyrogram.errors import (
     SessionPasswordNeeded,
     PasswordHashInvalid
 )
-from pyrogram1.errors import (
-    ApiIdInvalid as ApiIdInvalid1,
-    PhoneNumberInvalid as PhoneNumberInvalid1,
-    PhoneCodeInvalid as PhoneCodeInvalid1,
-    PhoneCodeExpired as PhoneCodeExpired1,
-    SessionPasswordNeeded as SessionPasswordNeeded1,
-    PasswordHashInvalid as PasswordHashInvalid1
-)
+
+
+class Client1:  # Pyrogram v1 support removed (outdated library)
+    pass
+
+
+class _Unused(Exception):
+    pass
+
+
+ApiIdInvalid1 = PhoneNumberInvalid1 = PhoneCodeInvalid1 = _Unused
+PhoneCodeExpired1 = SessionPasswordNeeded1 = PasswordHashInvalid1 = _Unused
 from telethon.errors import (
     ApiIdInvalidError,
     PhoneNumberInvalidError,
@@ -37,7 +40,6 @@ import config
 ask_ques = "**» ▷ 𝐂𝐡𝐨𝐨𝐬𝐞 𝐓𝐡𝐞 𝐒𝐭𝐫𝐢𝐧𝐠 𝐖𝐡𝐢𝐜𝐡 𝐘𝐨𝐮 𝐖𝐚𝐧𝐭 ✔️ : :**"
 buttons_ques = [
     [
-        InlineKeyboardButton("👉𝐏𝐘𝐑𝐎𝐆𝐑𝐀𝐌🔥", callback_data="pyrogram1"),
         InlineKeyboardButton("👉𝐏𝐘𝐑𝐎𝐆𝐑𝐀𝐌 𝐕2🔥", callback_data="pyrogram"),
     ],
     [
