@@ -2,7 +2,6 @@ dnspython==2.2.1
 motor==3.1.1
 pymongo==4.3.3
 psutil==5.9.4
-pyromod==1.5
 kurigram
 pyrogram1==0.1.0
 python-dotenv==0.21.0
